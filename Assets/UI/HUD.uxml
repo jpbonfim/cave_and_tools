@@ -1,0 +1,7 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/Styles/StatusBar.uss?fileID=7433441132597879392&amp;guid=37bbbff90313b1943a3d2dcfafe6e52a&amp;type=3#StatusBar" />
+    <ui:VisualElement name="Bars" style="flex-grow: 1; width: 100%; height: 30%; margin-top: 10px; margin-right: 10px; margin-bottom: 10px; margin-left: 10px;">
+        <ui:ProgressBar value="50" name="HealthBar" class="status-bar" />
+        <ui:ProgressBar value="50" name="StaminaBar" class="status-bar" />
+    </ui:VisualElement>
+</ui:UXML>

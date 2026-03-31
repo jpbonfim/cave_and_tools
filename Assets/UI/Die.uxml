@@ -1,0 +1,8 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/Styles/Die.uss?fileID=7433441132597879392&amp;guid=3490a815ddb0a6646a6a25c5eb2b9d2f&amp;type=3#Die" />
+    <ui:VisualElement name="Wrapper" style="flex-grow: 1; width: 100%; height: 100%; align-items: center; justify-content: center; color: rgb(0, 0, 0); background-color: rgb(84, 49, 49);">
+        <ui:Label text="Você morreu" name="DieAlert" class="alert-text" />
+        <ui:Button text="Tentar novamente" name="TryAgain" class="buttons" />
+        <ui:Button text="Voltar ao menu" name="BackMenu" class="buttons" />
+    </ui:VisualElement>
+</ui:UXML>

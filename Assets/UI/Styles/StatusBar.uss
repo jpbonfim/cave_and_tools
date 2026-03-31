@@ -1,0 +1,56 @@
+.status-bar {
+    width: 30%;
+    height: 20px;
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+    border-bottom-left-radius: 0;
+    border-top-width: 0;
+    border-right-width: 0;
+    border-bottom-width: 0;
+    border-left-width: 0;
+}
+
+#HealthBar .unity-progress-bar__progress {
+    -unity-background-image-tint-color: rgb(253, 24, 31);
+    background-color: rgb(255, 0, 0);
+}
+
+#StaminaBar .unity-progress-bar__progress {
+    -unity-background-image-tint-color: rgb(13, 255, 0);
+    background-color: rgb(10, 255, 0);
+}
+
+.status-bar .unity-progress-bar__background {
+    background-color: rgba(255, 255, 255, 0);
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+    border-bottom-left-radius: 0;
+    border-top-width: 2px;
+    border-right-width: 2px;
+    border-bottom-width: 2px;
+    border-left-width: 2px;
+    border-left-color: rgb(255, 255, 255);
+    border-right-color: rgb(255, 255, 255);
+    border-top-color: rgb(255, 255, 255);
+    border-bottom-color: rgb(255, 255, 255);
+    scale: 1 1;
+    margin-top: 0;
+    margin-right: 0;
+    margin-bottom: 0;
+    margin-left: 0;
+    padding-top: 0;
+    padding-right: 0;
+    padding-bottom: 0;
+    padding-left: 0;
+}
+
+.status-bar .unity-progress-bar__progress {
+    -unity-background-image-tint-color: rgb(13, 255, 0);
+    background-color: rgb(255, 255, 255);
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+    border-bottom-left-radius: 0;
+}

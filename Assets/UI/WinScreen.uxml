@@ -1,0 +1,7 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/Styles/Win.uss?fileID=7433441132597879392&amp;guid=e72f807e00c2a134fb7590ec0bd73c0f&amp;type=3#Win" />
+    <ui:VisualElement name="Wrapper" style="flex-grow: 1; width: 100%; height: 100%; justify-content: center; align-items: center; background-color: rgb(176, 165, 49);">
+        <ui:Label text="Você escapou" name="WinAlert" class="alert-text" />
+        <ui:Button text="Volta ao menu" name="BackMenu" class="button" />
+    </ui:VisualElement>
+</ui:UXML>
